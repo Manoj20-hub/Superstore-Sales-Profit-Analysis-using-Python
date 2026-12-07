@@ -48,4 +48,5 @@ The main objective of this project is to develop practical data analysis skills,
 ![Snapshot](https://github.com/Manoj20-hub/Superstore-Sales-Profit-Analysis-using-Python/blob/main/monthly-sales-analysis.png%20(2).png)
 
 # Sales-By-Category-Analysis
-![Snapshot](
+![Snapshot](https://github.com/Manoj20-hub/Superstore-Sales-Profit-Analysis-using-Python/blob/main/sales-by-category.png.png)
+
