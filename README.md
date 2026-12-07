@@ -44,3 +44,8 @@ Using Python libraries, I explored the dataset and created interactive visualiza
 
 The main objective of this project is to develop practical data analysis skills, understand business performance through data, and convert raw sales information into meaningful insights using Python.
 
+# Monthly-Sales-Analysis
+![Snapshot](https://github.com/Manoj20-hub/Superstore-Sales-Profit-Analysis-using-Python/blob/main/monthly-sales-analysis.png%20(2).png)
+
+# Sales-By-Category-Analysis
+![Snapshot](
