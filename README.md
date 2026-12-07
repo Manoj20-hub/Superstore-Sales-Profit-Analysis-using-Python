@@ -44,5 +44,3 @@ Using Python libraries, I explored the dataset and created interactive visualiza
 
 The main objective of this project is to develop practical data analysis skills, understand business performance through data, and convert raw sales information into meaningful insights using Python.
 
-# Screenshot of the Project
-![Screenshot](
